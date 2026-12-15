@@ -43,7 +43,7 @@ Saat ini sedang menempuh S2 Magister Teknologi Informasi di UPN "Veteran" Jawa T
 | **Precisa XM60 Reader** | Membaca hasil moisture analyzer via RS232 dan export langsung ke Excel | Python · Tkinter · Openpyxl |
 | **QCI E-Filing Sample** | Tracking retensi botol sampel bahan baku dengan barcode | Tauri · React · FastAPI · PostgreSQL |
 | **Truck Queue** | Desain sistem antrean truk dan alur sampling QC | Figma · System Analysis |
-| **Oil Palm Leaf Classifier** | Riset tesis: klasifikasi penyakit daun kelapa sawit | Python · EfficientNet |
+| **Oil Palm Leaf Classifier** | Riset tesis | Python · EfficientNet |
 
 <br/>
 
