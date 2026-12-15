@@ -11,8 +11,8 @@
 
 <p align="center">
   <a href="mailto:akbartriprakoso@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://linkedin.com/in/akbar-triprakoso"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/akbartriprakoso"><img src="https://img.shields.io/badge/Instagram-0f172a?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://linkedin.com/in/akbar-tri-prakoso-b26bb480/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/prakoko"><img src="https://img.shields.io/badge/Instagram-0f172a?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://github.com/akbartriprakoso?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0f172a?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
 </p>
 
