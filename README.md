@@ -18,14 +18,6 @@
 
 <br/>
 
-### Tentang
-
-QC Automation di **PT Charoen Pokphand Indonesia** (Feedmill Plant Krian), berbasis di Surabaya.
-Saya menghubungkan mesin, sensor, dan data QC dengan aplikasi yang benar-benar dipakai operator — dari pembacaan RS232 sampai dashboard.
-Saat ini sedang menempuh S2 Magister Teknologi Informasi di UPN "Veteran" Jawa Timur.
-
-<br/>
-
 ### Stack
 
 <p align="left">
